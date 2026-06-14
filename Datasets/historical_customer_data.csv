@@ -1,0 +1,6 @@
+customer_id,first_name,email,city,registration_date,last_updated_ts
+C001,john,JOHN.SMITH@gmail.com,new york,10-Jan-24,1/10/2024 10:15
+C002,alice,alice.johnson@gmail.com,boston,11-Jan-24,1/11/2024 11:20
+C003,michael,michael.brown@gmail.com,chicago,12-Jan-24,1/12/2024 9:10
+C004,sarah,sarah.davis@gmail.com,seattle,13-Jan-24,1/13/2024 15:45
+C005,david,david.wilson@gmail.com,dallas,14-Jan-24,1/14/2024 16:00
